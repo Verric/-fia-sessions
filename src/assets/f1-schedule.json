@@ -1,0 +1,911 @@
+[
+  {
+    "shortName": "Australian Grand Prix",
+    "country": "Australia",
+    "timezone": "Australia/Melbourne",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-03-06T01:30:00Z",
+        "sessionEnd": "2026-03-06T02:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-03-06T05:00:00Z",
+        "sessionEnd": "2026-03-06T06:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-03-07T01:30:00Z",
+        "sessionEnd": "2026-03-07T02:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-03-07T05:00:00Z",
+        "sessionEnd": "2026-03-07T06:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-03-08T04:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Chinese Grand Prix",
+    "country": "China",
+    "timezone": "Asia/Shanghai",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-03-13T03:30:00Z",
+        "sessionEnd": "2026-03-13T04:30:00Z"
+      },
+      {
+        "name": "Sprint Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-03-13T07:30:00Z",
+        "sessionEnd": "2026-03-13T08:14:00Z"
+      },
+      {
+        "name": "Sprint",
+        "type": "race",
+        "sessionStart": "2026-03-14T03:00:00Z",
+        "sessionEnd": "2026-03-14T04:00:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-03-14T07:00:00Z",
+        "sessionEnd": "2026-03-14T08:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-03-15T07:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Japanese Grand Prix",
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-03-27T02:30:00Z",
+        "sessionEnd": "2026-03-27T03:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-03-27T06:00:00Z",
+        "sessionEnd": "2026-03-27T07:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-03-28T02:30:00Z",
+        "sessionEnd": "2026-03-28T03:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-03-28T06:00:00Z",
+        "sessionEnd": "2026-03-28T07:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-03-29T05:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Bahrain Grand Prix",
+    "fullRaceName": "Formula 1 Gulf Air Bahrain Grand Prix 2026",
+    "country": "Bahrain",
+    "timezone": "Asia/Bahrain",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-04-10T10:30:00Z",
+        "sessionEnd": "2026-04-10T11:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-04-10T15:00:00Z",
+        "sessionEnd": "2026-04-10T16:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-04-11T12:30:00Z",
+        "sessionEnd": "2026-04-11T13:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-04-11T16:00:00Z",
+        "sessionEnd": "2026-04-11T17:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-04-12T15:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Saudi Arabian Grand Prix",
+    "fullRaceName": "Formula 1 STC Saudi Arabian Grand Prix 2026",
+    "country": "Saudi Arabia",
+    "timezone": "Asia/Riyadh",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-04-17T12:30:00Z",
+        "sessionEnd": "2026-04-17T13:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-04-17T16:00:00Z",
+        "sessionEnd": "2026-04-17T17:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-04-18T12:30:00Z",
+        "sessionEnd": "2026-04-18T13:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-04-18T16:00:00Z",
+        "sessionEnd": "2026-04-18T17:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-04-19T16:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Miami Grand Prix",
+    "fullRaceName": "Formula 1 Crypto.com Miami Grand Prix 2026",
+    "country": "USA",
+    "timezone": "America/New_York",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-05-01T16:30:00Z",
+        "sessionEnd": "2026-05-01T17:30:00Z"
+      },
+      {
+        "name": "Sprint Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-05-01T20:30:00Z",
+        "sessionEnd": "2026-05-01T21:14:00Z"
+      },
+      {
+        "name": "Sprint",
+        "type": "race",
+        "sessionStart": "2026-05-02T16:00:00Z",
+        "sessionEnd": "2026-05-02T17:00:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-05-02T20:00:00Z",
+        "sessionEnd": "2026-05-02T21:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-05-03T20:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Canadian Grand Prix",
+    "fullRaceName": "Formula 1 Lenovo Grand Prix du Canada 2026",
+    "country": "Canada",
+    "timezone": "America/Toronto",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-05-23T16:30:00Z",
+        "sessionEnd": "2026-05-23T17:30:00Z"
+      },
+      {
+        "name": "Sprint Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-05-23T20:30:00Z",
+        "sessionEnd": "2026-05-23T21:14:00Z"
+      },
+      {
+        "name": "Sprint",
+        "type": "race",
+        "sessionStart": "2026-05-24T16:00:00Z",
+        "sessionEnd": "2026-05-24T17:00:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-05-24T20:00:00Z",
+        "sessionEnd": "2026-05-24T21:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-05-25T20:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Monaco Grand Prix",
+    "fullRaceName": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+    "country": "Monaco",
+    "timezone": "Europe/Monaco",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-06-05T10:30:00Z",
+        "sessionEnd": "2026-06-05T11:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-06-05T14:00:00Z",
+        "sessionEnd": "2026-06-05T15:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-06-06T09:30:00Z",
+        "sessionEnd": "2026-06-06T10:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-06-06T13:00:00Z",
+        "sessionEnd": "2026-06-06T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-06-07T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Spanish Grand Prix",
+    "fullRaceName": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-06-12T10:30:00Z",
+        "sessionEnd": "2026-06-12T11:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-06-12T14:00:00Z",
+        "sessionEnd": "2026-06-12T15:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-06-13T09:30:00Z",
+        "sessionEnd": "2026-06-13T10:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-06-13T13:00:00Z",
+        "sessionEnd": "2026-06-13T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-06-14T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Austrian Grand Prix",
+    "fullRaceName": "Formula 1 Lenovo Austrian Grand Prix 2026",
+    "country": "Austria",
+    "timezone": "Europe/Vienna",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-06-26T10:30:00Z",
+        "sessionEnd": "2026-06-26T11:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-06-26T14:00:00Z",
+        "sessionEnd": "2026-06-26T15:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-06-27T09:30:00Z",
+        "sessionEnd": "2026-06-27T10:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-06-27T13:00:00Z",
+        "sessionEnd": "2026-06-27T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-06-28T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "British Grand Prix",
+    "fullRaceName": "Formula 1 Pirelli British Grand Prix 2026",
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-07-03T10:30:00Z",
+        "sessionEnd": "2026-07-03T11:30:00Z"
+      },
+      {
+        "name": "Sprint Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-07-03T14:30:00Z",
+        "sessionEnd": "2026-07-03T15:14:00Z"
+      },
+      {
+        "name": "Sprint",
+        "type": "sprint",
+        "sessionStart": "2026-07-04T10:00:00Z",
+        "sessionEnd": "2026-07-04T11:00:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-07-04T14:00:00Z",
+        "sessionEnd": "2026-07-04T15:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-07-05T13:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Belgian Grand Prix",
+    "fullRaceName": "Formula 1 Belgian Grand Prix 2026",
+    "country": "Belgium",
+    "timezone": "Europe/Brussels",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-07-17T10:30:00Z",
+        "sessionEnd": "2026-07-17T11:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-07-17T14:00:00Z",
+        "sessionEnd": "2026-07-17T15:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-07-18T09:30:00Z",
+        "sessionEnd": "2026-07-18T10:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-07-18T13:00:00Z",
+        "sessionEnd": "2026-07-18T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-07-19T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Hungarian Grand Prix",
+    "fullRaceName": "Formula 1 AWS Hungarian Grand Prix 2026",
+    "country": "Hungary",
+    "timezone": "Europe/Budapest",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-07-24T10:30:00Z",
+        "sessionEnd": "2026-07-24T11:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-07-24T14:00:00Z",
+        "sessionEnd": "2026-07-24T15:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-07-25T09:30:00Z",
+        "sessionEnd": "2026-07-25T10:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-07-25T13:00:00Z",
+        "sessionEnd": "2026-07-25T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-07-26T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Dutch Grand Prix",
+    "fullRaceName": "Formula 1 Heineken Dutch Grand Prix 2026",
+    "country": "Netherlands",
+    "timezone": "Europe/Amsterdam",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-08-21T09:30:00Z",
+        "sessionEnd": "2026-08-21T10:30:00Z"
+      },
+      {
+        "name": "Sprint Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-08-21T13:30:00Z",
+        "sessionEnd": "2026-08-21T14:14:00Z"
+      },
+      {
+        "name": "Sprint",
+        "type": "race",
+        "sessionStart": "2026-08-22T09:00:00Z",
+        "sessionEnd": "2026-08-22T10:00:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-08-22T13:00:00Z",
+        "sessionEnd": "2026-08-22T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-08-23T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Italian Grand Prix",
+    "fullRaceName": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-09-04T09:30:00Z",
+        "sessionEnd": "2026-09-04T10:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-09-04T13:00:00Z",
+        "sessionEnd": "2026-09-04T14:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-09-05T09:30:00Z",
+        "sessionEnd": "2026-09-05T10:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-09-05T13:00:00Z",
+        "sessionEnd": "2026-09-05T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-09-06T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Spanish Grand Prix",
+    "fullRaceName": "Formula 1 TAG Heuer Gran Premio de España 2026",
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-09-11T10:30:00Z",
+        "sessionEnd": "2026-09-11T11:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-09-11T14:00:00Z",
+        "sessionEnd": "2026-09-11T15:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-09-12T09:30:00Z",
+        "sessionEnd": "2026-09-12T10:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-09-12T13:00:00Z",
+        "sessionEnd": "2026-09-12T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-09-13T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Azerbaijan Grand Prix",
+    "fullRaceName": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+    "country": "Azerbaijan",
+    "timezone": "Asia/Baku",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-09-24T07:30:00Z",
+        "sessionEnd": "2026-09-24T08:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-09-24T11:00:00Z",
+        "sessionEnd": "2026-09-24T12:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-09-25T07:30:00Z",
+        "sessionEnd": "2026-09-25T08:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-09-25T11:00:00Z",
+        "sessionEnd": "2026-09-25T12:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-09-26T10:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Singapore Grand Prix",
+    "fullRaceName": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+    "country": "Singapore",
+    "timezone": "Asia/Singapore",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-10-09T09:30:00Z",
+        "sessionEnd": "2026-10-09T10:30:00Z"
+      },
+      {
+        "name": "Sprint Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-10-09T12:30:00Z",
+        "sessionEnd": "2026-10-09T13:14:00Z"
+      },
+      {
+        "name": "Sprint",
+        "type": "race",
+        "sessionStart": "2026-10-10T09:00:00Z",
+        "sessionEnd": "2026-10-10T10:00:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-10-10T13:00:00Z",
+        "sessionEnd": "2026-10-10T14:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-10-11T12:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "United States Grand Prix",
+    "fullRaceName": "Formula 1 MSC Cruises United States Grand Prix 2026",
+    "country": "USA",
+    "timezone": "America/Chicago",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-10-24T19:30:00Z",
+        "sessionEnd": "2026-10-24T20:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-10-24T23:00:00Z",
+        "sessionEnd": "2026-10-25T00:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-10-25T19:30:00Z",
+        "sessionEnd": "2026-10-25T20:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-10-25T23:00:00Z",
+        "sessionEnd": "2026-10-26T00:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-10-26T22:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Mexico City Grand Prix",
+    "fullRaceName": "Formula 1 Gran Premio de la Ciudad de México 2026",
+    "country": "Mexico",
+    "timezone": "America/Mexico_City",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-10-31T16:30:00Z",
+        "sessionEnd": "2026-10-31T17:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-10-31T20:00:00Z",
+        "sessionEnd": "2026-10-31T21:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-11-01T15:30:00Z",
+        "sessionEnd": "2026-11-01T16:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-11-01T19:00:00Z",
+        "sessionEnd": "2026-11-01T20:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-11-02T18:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "São Paulo Grand Prix",
+    "fullRaceName": "Formula 1 MSC Cruises Grande Prêmio de São Paulo 2026",
+    "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-11-07T13:30:00Z",
+        "sessionEnd": "2026-11-07T14:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-11-07T17:00:00Z",
+        "sessionEnd": "2026-11-07T18:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-11-08T12:30:00Z",
+        "sessionEnd": "2026-11-08T13:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-11-08T16:00:00Z",
+        "sessionEnd": "2026-11-08T17:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-11-09T15:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Las Vegas Grand Prix",
+    "fullRaceName": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+    "country": "USA",
+    "timezone": "America/Los_Angeles",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-11-21T04:30:00Z",
+        "sessionEnd": "2026-11-21T05:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-11-21T08:00:00Z",
+        "sessionEnd": "2026-11-21T09:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-11-22T04:30:00Z",
+        "sessionEnd": "2026-11-22T05:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-11-22T08:00:00Z",
+        "sessionEnd": "2026-11-22T09:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-11-23T08:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Qatar Grand Prix",
+    "fullRaceName": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+    "country": "Qatar",
+    "timezone": "Asia/Qatar",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-11-27T21:30:00Z",
+        "sessionEnd": "2026-11-27T22:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-11-28T01:00:00Z",
+        "sessionEnd": "2026-11-28T02:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-11-28T22:30:00Z",
+        "sessionEnd": "2026-11-28T23:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-11-29T02:00:00Z",
+        "sessionEnd": "2026-11-29T03:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-11-30T00:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Abu Dhabi Grand Prix",
+    "fullRaceName": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026",
+    "country": "UAE",
+    "timezone": "Asia/Dubai",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": "2026-12-04T09:30:00Z",
+        "sessionEnd": "2026-12-04T10:30:00Z"
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": "2026-12-04T13:00:00Z",
+        "sessionEnd": "2026-12-04T14:00:00Z"
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": "2026-12-05T10:30:00Z",
+        "sessionEnd": "2026-12-05T11:30:00Z"
+      },
+      {
+        "name": "Qualifying",
+        "type": "qualifying",
+        "sessionStart": "2026-12-05T14:00:00Z",
+        "sessionEnd": "2026-12-05T15:00:00Z"
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-12-06T13:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  }
+]

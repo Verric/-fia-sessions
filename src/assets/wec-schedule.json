@@ -1,0 +1,474 @@
+[
+  {
+    "shortName": "Qatar 1812KM",
+    "fullRaceName": "Qatar 1812KM",
+    "country": "Qatar",
+    "timezone": "Asia/Qatar",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": "2026-03-28T00:00:00Z",
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "6 Hours of Imola",
+    "fullRaceName": "6 Hours of Imola",
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": null,
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "6 Hours of Spa-Francorchamps",
+    "fullRaceName": "TotalEnergies 6 Hours of Spa-Francorchamps",
+    "country": "Belgium",
+    "timezone": "Europe/Brussels",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": null,
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "24 Hours of Le Mans",
+    "fullRaceName": "24 Hours of Le Mans",
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - LMP2 & LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole 1 - LMP2 & LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole 2 - LMP2 & LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole 1 - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole 2 - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 4",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Warm-up",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": null,
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "6 Hours of São Paulo",
+    "fullRaceName": "Rolex 6 Hours of São Paulo",
+    "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
+    "sessions": [
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": null,
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "Lone Star Le Mans",
+    "fullRaceName": "Lone Star Le Mans",
+    "country": "USA",
+    "timezone": "America/Chicago",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": null,
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "6 Hours of Fuji",
+    "fullRaceName": "6 Hours of Fuji",
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": null,
+        "sessionEnd": null
+      }
+    ]
+  },
+  {
+    "shortName": "8 Hours of Bahrain",
+    "fullRaceName": "Bapco Energies 8 Hours of Bahrain",
+    "country": "Bahrain",
+    "timezone": "Asia/Bahrain",
+    "sessions": [
+      {
+        "name": "Free Practice 1",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 2",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Free Practice 3",
+        "type": "practice",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - LMGT3",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Qualifying - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Hyperpole - HYPERCAR",
+        "type": "qualifying",
+        "sessionStart": null,
+        "sessionEnd": null
+      },
+      {
+        "name": "Race",
+        "type": "race",
+        "sessionStart": null,
+        "sessionEnd": null
+      }
+    ]
+  }
+]
